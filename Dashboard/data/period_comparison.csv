@@ -1,0 +1,9 @@
+Day_Type,Time_Period,trips,avg_fare
+Weekday,Afternoon (12-17),2664608,30.51
+Weekday,Evening (18-22),2523925,29.92
+Weekday,Morning (6-11),1895661,29.74
+Weekday,Night (23-5),714361,32.03
+Weekend,Afternoon (12-17),1027463,28.41
+Weekend,Evening (18-22),872823,29.48
+Weekend,Night (23-5),744755,29.72
+Weekend,Morning (6-11),495258,26.79
